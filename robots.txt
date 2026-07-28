@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barokis.github.io/barokisketx/sitemap.xml
